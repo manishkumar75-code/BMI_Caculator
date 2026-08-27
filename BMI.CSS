@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #212121 ;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: rgb(30, 255, 0);
+}
+
+/* Main container */
+.container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #333;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+   color: rgb(244, 143, 35); margin-bottom: 30px;
+}
+
+/* Input area */
+form p {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+input {
+    width: 180px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Button */
+button {
+    margin-top: 10px;
+    padding: 12px 25px;
+    background-color: rgb(255, 165, 0);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cb8229;
+}
+
+/* Result */
+#result {
+    margin: 25px 0;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Weight Guide */
+#Weight-guide {
+    margin-top: 30px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#Weight-guide h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
